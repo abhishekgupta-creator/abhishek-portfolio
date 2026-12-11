@@ -142,7 +142,8 @@ function SectionHeading({ eyebrow, title, note }: { eyebrow: string; title: stri
 }
 
 function ProjectVisual({ project, index }: { project: typeof projects[number]; index: number }) {
-  if (project.image) return <img className="project-image" src={project.image} alt={`${project.name} application preview`} loading="lazy" />
+  const [imageFailed, setImageFailed] = useState(false)
+  if (project.image && !imageFailed) return <img className="project-image" src={project.image} alt={`${project.name} application preview`} loading="lazy" onError={() => setImageFailed(true)} />
   const Icon = index === 2 ? MousePointer2 : index === 3 ? BarChart3 : Database
   return <div className={`project-art art-${project.accent}`}>
     <div className="art-window"><div className="art-toolbar"><i /><i /><i /><span>{project.name.toLowerCase().replaceAll(' ', '-')}</span></div>
