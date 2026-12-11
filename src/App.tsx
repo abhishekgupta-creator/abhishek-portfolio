@@ -243,9 +243,9 @@ function App() {
         </section>
 
         <section className="resume-section section-container" id="resume">
-          <SectionHeading eyebrow="MY RESUME" title="The details behind the projects." note="Choose the profile most relevant to the opportunity." />
-          <div className="resume-grid"><article className="resume-card"><span className="resume-icon"><Code2 /></span><div><span className="eyebrow">01 / ENGINEERING</span><h3>Software Developer</h3><p>Software development, Python, programming fundamentals and project experience.</p></div><a href="mailto:Abhishekguptapersonal@gmail.com?subject=Software%20Developer%20Resume%20Request">Request PDF <ArrowUpRight size={16} /></a></article><article className="resume-card"><span className="resume-icon"><BarChart3 /></span><div><span className="eyebrow">02 / ANALYTICS</span><h3>Data Analyst</h3><p>SQL, Excel, Power BI, data preparation and analytical project experience.</p></div><a href="mailto:Abhishekguptapersonal@gmail.com?subject=Data%20Analyst%20Resume%20Request">Request PDF <ArrowUpRight size={16} /></a></article></div>
-          <p className="resume-note">PDF files have not been added yet. These buttons let recruiters request the relevant version by email.</p>
+          <SectionHeading eyebrow="MY RESUME" title="The details behind the projects." note="Download the version most relevant to the opportunity." />
+          <div className="resume-grid"><article className="resume-card"><span className="resume-icon"><Code2 /></span><div><span className="eyebrow">01 / ENGINEERING</span><h3>Software Developer</h3><p>Software development, Python, programming fundamentals and project experience.</p></div><a href="/resumes/Abhishek_Gupta_Software.pdf" download="Abhishek_Gupta_Software.pdf">Download PDF <Download size={16} /></a></article><article className="resume-card"><span className="resume-icon"><BarChart3 /></span><div><span className="eyebrow">02 / ANALYTICS</span><h3>Data Analyst</h3><p>SQL, Excel, Power BI, data preparation and analytical project experience.</p></div><a href="/resumes/Abhishek_Gupta_Data_Analyst.pdf" download="Abhishek_Gupta_Data_Analyst.pdf">Download PDF <Download size={16} /></a></article></div>
+          <p className="resume-note">Direct PDF downloads from this portfolio.</p>
         </section>
 
         <section className="contact-section section-container" id="contact">
